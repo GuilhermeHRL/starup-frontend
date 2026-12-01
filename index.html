@@ -62,6 +62,9 @@
         <a href="#publicar-demanda" data-route="publicar-demanda" data-role="CLIENT" hidden
           ><span data-icon="plus"></span>Publicar demanda</a
         >
+        <a href="#assinaturas" data-route="assinaturas"
+          ><span data-icon="layers"></span>Assinaturas e serviços</a
+        >
       </nav>
       <div class="sidebar-bottom">
         <div class="sidebar-invite" id="sidebar-invite">
@@ -675,6 +678,89 @@
             </div>
           </div>
         </section>
+        <section id="subscriptions-view" class="view subscriptions-view" hidden aria-labelledby="subscriptions-title">
+          <div class="page-heading">
+            <div>
+              <p class="eyebrow">DO PRIMEIRO TESTE À PRÓXIMA CONQUISTA</p>
+              <h1 id="subscriptions-title">Assinaturas e serviços<span class="yellow-text">.</span></h1>
+              <p>Entre gratuitamente. Teste uma solução. Continue se fizer sentido para sua empresa.</p>
+            </div>
+          </div>
+          <div class="subscription-intro">
+            <span class="subscription-intro-icon" data-icon="rocket"></span>
+            <div>
+              <h2>Boas soluções merecem um primeiro teste.</h2>
+              <p>O acesso à StarUP é gratuito. Você paga pelo teste de uma solução da startup e só contrata a continuidade se aprovar o resultado.</p>
+            </div>
+            <a href="#vitrine" class="btn btn-yellow">Conhecer soluções</a>
+          </div>
+          <p class="subscription-demo-note"><span data-icon="eye"></span><span><strong>Prévia de contratação.</strong> Explore as opções e simule sua escolha, sem cobrança ou ativação de serviços.</span></p>
+          <div class="subscription-grid">
+            <article class="subscription-card" aria-labelledby="subscription-free-title">
+              <span class="subscription-label">PARA FAZER PARTE</span>
+              <span class="subscription-card-icon" data-icon="compass"></span>
+              <h2 id="subscription-free-title">Acesso à plataforma</h2>
+              <p>As conexões começam aqui, sem mensalidade de acesso.</p>
+              <p class="subscription-price">Grátis</p>
+              <p class="subscription-period">Para empresas, startups e investidores</p>
+              <ul class="subscription-features">
+                <li>Cadastro e publicação de necessidades</li>
+                <li>Consulta de oportunidades</li>
+                <li>Envio de propostas por startups</li>
+                <li>Consulta de informações por investidores</li>
+              </ul>
+              <a href="#vitrine" class="btn btn-outline btn-full">Explorar a plataforma</a>
+              <p class="subscription-card-footnote">Você contrata um serviço apenas quando precisar.</p>
+            </article>
+            <article class="subscription-card subscription-card-test" aria-labelledby="subscription-test-title">
+              <span class="subscription-label">O PRIMEIRO PASSO</span>
+              <span class="subscription-card-icon" data-icon="clock"></span>
+              <h2 id="subscription-test-title">Teste de uma solução</h2>
+              <p>Experimente a solução da startup em uma necessidade real.</p>
+              <p class="subscription-price"><span>R$</span> 19,90</p>
+              <p class="subscription-period">Pagamento único · de 30 a 45 dias</p>
+              <ul class="subscription-features">
+                <li>Prazo e entrega combinados antes do início</li>
+                <li>Valor cobre todo o período do teste</li>
+                <li>Limites de uso e atendimento definidos</li>
+                <li>Sem conversão automática em assinatura</li>
+              </ul>
+              <button type="button" class="btn btn-dark btn-full" data-subscription-plan="test">Simular teste</button>
+              <p class="subscription-card-footnote">Do valor: R$ 11,91 para a startup e R$ 7,99 para a StarUP, antes de taxas e impostos.</p>
+            </article>
+            <article class="subscription-card subscription-card-monthly" aria-labelledby="subscription-monthly-title">
+              <span class="subscription-label">SE O RESULTADO FIZER SENTIDO</span>
+              <span class="subscription-card-icon" data-icon="refresh"></span>
+              <h2 id="subscription-monthly-title">Continuidade do serviço</h2>
+              <p>Continue usando a solução que ajudou sua empresa.</p>
+              <p class="subscription-price"><span>R$</span> 34,90</p>
+              <p class="subscription-period">Por mês · contratação opcional após o teste</p>
+              <ul class="subscription-features">
+                <li>Uso contínuo da solução da startup</li>
+                <li>Suporte e correções conforme combinado</li>
+                <li>Início somente após aprovação e autorização</li>
+                <li>Participação da StarUP incluída no preço</li>
+              </ul>
+              <button type="button" class="btn btn-yellow btn-full" data-subscription-plan="monthly">Simular continuidade</button>
+              <p class="subscription-card-footnote">Por mês: R$ 26,17 para a startup e R$ 8,73 para a StarUP (25%, com arredondamento), antes de taxas e impostos.</p>
+            </article>
+          </div>
+          <div class="subscription-process" aria-labelledby="subscription-process-title">
+            <div class="section-heading"><div><h2 id="subscription-process-title">Você decide a cada etapa</h2><p>Do desafio ao uso contínuo, com os combinados claros.</p></div></div>
+            <div class="subscription-steps">
+              <article><span data-icon="compass"></span><h3>Encontre uma solução</h3><p>Conheça as startups e combine o escopo, a entrega e a duração do teste.</p></article>
+              <article><span data-icon="check"></span><h3>Teste e avalie</h3><p>O pagamento de R$ 19,90 cobre os 30 a 45 dias definidos para o teste.</p></article>
+              <article><span data-icon="refresh"></span><h3>Escolha continuar</h3><p>A mensalidade de R$ 34,90 só começa se você autorizar. Sem continuidade, o serviço termina após o teste.</p></article>
+            </div>
+          </div>
+          <div class="subscription-faq" aria-labelledby="subscription-faq-title">
+            <h2 id="subscription-faq-title">Antes de escolher</h2>
+            <details><summary>Preciso assinar para usar a StarUP?</summary><p>Não. O cadastro e a participação básica são gratuitos. A mensalidade é pela continuidade de uma solução da startup, e não pelo acesso à plataforma. Startups e investidores não pagam mensalidade de participação.</p></details>
+            <details><summary>O teste vira uma assinatura automaticamente?</summary><p>Não. O teste termina no prazo combinado, entre 30 e 45 dias. A continuidade depende da aprovação do serviço e de uma nova contratação autorizada pela empresa.</p></details>
+            <details><summary>O preço inclui qualquer tipo de desenvolvimento?</summary><p>Esses valores são para testes simples de soluções já prontas, com limites de uso e atendimento definidos. Desenvolvimento sob medida exige outro orçamento.</p></details>
+            <details><summary>Existe uma cobrança extra da StarUP?</summary><p>A participação da plataforma já está incluída nos R$ 19,90 do teste e nos R$ 34,90 da mensalidade. A divisão de taxas e impostos deve ser combinada antes da cobrança. Os preços de lançamento ainda serão validados com os primeiros clientes.</p></details>
+          </div>
+        </section>
         <footer class="footer">
           <span class="footer-brand">Star<span>UP</span>.</span>
           <p>Boas conexões. Resultados reais.</p>
@@ -690,6 +776,29 @@
       aria-label="Fechar navegação"
       hidden
     ></button>
+    <dialog id="subscription-dialog" class="modal subscription-modal" aria-labelledby="subscription-dialog-title" aria-describedby="subscription-dialog-description">
+      <div class="modal-header"><span class="eyebrow">PRÉVIA · SEM COBRANÇA</span><button type="button" class="icon-button" data-close-dialog aria-label="Fechar">×</button></div>
+      <h2 id="subscription-dialog-title">Confira sua escolha</h2>
+      <p id="subscription-dialog-description">Esta simulação não contrata nem ativa um serviço.</p>
+      <form id="subscription-preview-form">
+        <dl class="subscription-summary">
+          <div><dt>Serviço</dt><dd id="subscription-summary-name"></dd></div>
+          <div><dt>Valor</dt><dd id="subscription-summary-price"></dd></div>
+          <div><dt>Para a startup</dt><dd id="subscription-summary-startup"></dd></div>
+          <div><dt>Para a StarUP</dt><dd id="subscription-summary-platform"></dd></div>
+        </dl>
+        <p class="subscription-summary-note">Divisão antes de taxas e impostos. A participação da StarUP já está incluída no valor.</p>
+        <label id="subscription-duration-field" for="subscription-duration">Duração do teste (dias)<input id="subscription-duration" name="duration" type="number" min="30" max="45" step="1" value="30" required /><small>Entre 30 e 45 dias, a combinar antes do início.</small></label>
+        <p id="subscription-monthly-note" hidden>A continuidade só pode ser contratada após o teste, com aprovação da empresa. O acesso básico à StarUP continua gratuito.</p>
+        <label class="check subscription-consent"><input id="subscription-consent" name="consent" type="checkbox" required /><span id="subscription-consent-text"></span></label>
+        <button type="submit" class="btn btn-dark btn-full">Concluir simulação</button>
+      </form>
+      <div id="subscription-result" class="subscription-result" role="status" hidden>
+        <span data-icon="check"></span><p id="subscription-result-text"></p>
+        <p>Nenhuma cobrança foi realizada e nenhum serviço foi ativado.</p>
+        <button type="button" class="btn btn-dark btn-full" data-close-dialog>Voltar às opções</button>
+      </div>
+    </dialog>
     <dialog
       id="auth-dialog"
       class="modal auth-modal"
