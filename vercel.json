@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "routes": [
+    {
+      "src": "^/api/v1/(.*)$",
+      "dest": "https://starup-pi-api.onrender.com/api/v1/$1"
+    }
+  ]
+}
